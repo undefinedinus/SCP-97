@@ -13,10 +13,11 @@ Jars go to `build/libs`. The first Forge build of each Minecraft version decompi
 
 ## Releasing
 
-GitHub Actions builds every push to `main`. To publish a release, set `mod_version` in `gradle.properties`, commit, then push a matching tag:
+GitHub Actions builds every push to `main`. To publish a release, set `mod_version` in `gradle.properties`, commit, then push a matching tag. Push the tag by itself: when it went up together with `main`, GitHub did not start the release build.
 
+    git push origin main
     git tag v1.0.2
-    git push origin main v1.0.2
+    git push origin v1.0.2
 
 ## Testing
 
