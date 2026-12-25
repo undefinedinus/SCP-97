@@ -1,0 +1,13 @@
+{
+  "itemGroup.scp97": "SCP-97",
+  "entity.scp97.scp_97": "SCP-97",
+  "entity.scp97.child": "SCP-97 con",
+  "entity.scp97.firefly": "Đom đóm ánh sáng",
+  "entity.scp97.magic_circle": "Vòng tròn ma thuật",
+  "entity.scp97.angel_fireball": "Cầu lửa Thiên Thần",
+  "item.scp97.scp_97_spawn_egg": "Trứng triệu hồi SCP-97",
+  "item.scp97.cross": "Thánh giá SCP-097",
+  "item.scp97.lightstick": "Lightstick J97 Ver.2",
+  "scp97.cross.saved": "Thánh giá SCP-097 đã cứu bạn!",
+  "scp97.cooldown.reset": "Đã đặt lại bộ đếm sinh con của SCP-97."
+}

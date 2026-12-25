@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "scp97.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["LivingEntityMixin", "MinecraftServerMixin"${dev_mixins}],
+  "client": [${client_mixins}],
+  "injectors": { "defaultRequire": 1 }
+}

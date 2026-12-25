@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "scp97",
+  "version": "${version}",
+  "name": "SCP-97",
+  "description": "SCP-97 appears in villages, follows villagers, and turns into a flying Angel when players or villagers are attacked.",
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": { "main": ["scp97.platform.fabric.FabricEntry"], "client": ["scp97.platform.fabric.FabricClient"] },
+  "mixins": ["scp97.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${mc}",
+    "java": ">=${java}",
+    "fabric-api": "*"
+  }
+}

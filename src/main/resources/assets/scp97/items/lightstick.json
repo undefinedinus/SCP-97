@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "ground",
+          "fixed",
+          "on_shelf"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "scp97:item/lightstick"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:special",
+      "base": "scp97:item/lightstick_in_hand",
+      "model": {
+        "type": "scp97:lightstick"
+      }
+    }
+  }
+}

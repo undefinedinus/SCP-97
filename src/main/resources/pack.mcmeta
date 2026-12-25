@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "SCP-97",
+    "pack_format": 64,
+    "supported_formats": [64, 9999],
+    "min_format": 64,
+    "max_format": 9999
+  }
+}

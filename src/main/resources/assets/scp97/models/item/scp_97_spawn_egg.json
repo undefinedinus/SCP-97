@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "scp97:item/scp_97_spawn_egg"
+  }
+}

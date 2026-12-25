@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="scp97"
+version="${version}"
+displayName="SCP-97"
+description="SCP-97 appears in villages, follows villagers, and turns into a flying Angel when players or villagers are attacked."
+
+[[mixins]]
+config="scp97.mixins.json"
+
+[[dependencies.scp97]]
+modId="neoforge"
+type="required"
+versionRange="[${loader_version},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.scp97]]
+modId="minecraft"
+type="required"
+versionRange="[${mc}]"
+ordering="NONE"
+side="BOTH"
