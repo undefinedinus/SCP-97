@@ -67,3 +67,5 @@ tasks.jar { destinationDirectory = rootProject.layout.buildDirectory.dir("libs")
 
 // Both write to the merged folder, and processResources clears out whatever it did not put there.
 tasks.compileJava { mustRunAfter(tasks.processResources) }
+
+tasks.jar { from(rootProject.file("LICENSE")) { rename { "LICENSE_scp97" } } }

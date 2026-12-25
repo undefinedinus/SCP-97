@@ -11,6 +11,13 @@ Needs JDK 25. One source tree builds all 24 targets; `//? if >=26.4 {` comments 
 
 Jars go to `build/libs`. The first Forge build of each Minecraft version decompiles the game and takes about ten minutes.
 
+## Releasing
+
+GitHub Actions builds every push to `main`. To publish a release, set `mod_version` in `gradle.properties`, commit, then push a matching tag:
+
+    git tag v1.0.2
+    git push origin main v1.0.2
+
 ## Testing
 
 `tools/selftest.sh 26.4.1-fabric` starts a client, creates a flat world, plays through the mod's behaviour, and saves screenshots.
@@ -18,4 +25,8 @@ With `SCP97_BENCH=1` it takes close-ups and measures the frame rate with ten SCP
 
 ## Assets
 
-`tools/convert_assets.py` regenerates `src/main/resources/assets/scp97` from the add-on's resource pack. It also writes the lighter meshes (`scp97_far*`) used at a distance. The assets belong to the add-on's author.
+`tools/convert_assets.py` regenerates `src/main/resources/assets/scp97` from the add-on's resource pack. It also writes the lighter meshes (`scp97_far*`) used at a distance. The mod icon, `src/main/resources/scp97.png`, is the add-on's own.
+
+## License
+
+The code is licensed under the [GNU General Public License v3.0](LICENSE). The models, textures, sounds, animations and icon come from the add-on and belong to its author, so that license does not cover them.

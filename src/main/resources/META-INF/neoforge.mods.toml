@@ -1,11 +1,12 @@
 modLoader="javafml"
 loaderVersion="[1,)"
-license="All Rights Reserved"
+license="GPL-3.0-only"
 
 [[mods]]
 modId="scp97"
 version="${version}"
 displayName="SCP-97"
+logoFile="scp97.png"
 description="SCP-97 appears in villages, follows villagers, and turns into a flying Angel when players or villagers are attacked."
 
 [[mixins]]

@@ -43,3 +43,5 @@ dependencies {
 }
 
 tasks.jar { destinationDirectory = rootProject.layout.buildDirectory.dir("libs") }
+
+tasks.jar { from(rootProject.file("LICENSE")) { rename { "LICENSE_scp97" } } }
